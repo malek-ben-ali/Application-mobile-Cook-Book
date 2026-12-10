@@ -109,4 +109,4 @@ Créer une application mobile conviviale qui rend la découverte des recettes cu
 
 ---
 
-**CookBook – A world of recipes in one application.** 🍴
+**CookBook – A world of recipes in one application.** 
